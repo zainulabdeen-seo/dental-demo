@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pearl Dental Care | Dentist in Johar Town, Lahore</title>
+<meta name="description" content="Pearl Dental Care in Johar Town, Lahore — cleaning, braces, implants, whitening and kids dentistry. Book an appointment online.">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: #1f2a2e; line-height: 1.6; background: #ffffff; }
+  a { text-decoration: none; }
+  img { display: block; max-width: 100%; }
+  .sample-bar { background: #0b3b4d; color: #fff; text-align: center; font-size: 13px; padding: 8px 14px; }
+  .sample-bar b { font-weight: 700; }
+  header { position: sticky; top: 0; background: #fff; box-shadow: 0 1px 8px rgba(0,0,0,.08); z-index: 50; }
+  .nav { max-width: 1100px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; padding: 14px 20px; }
+  .logo { display: flex; align-items: center; gap: 10px; font-size: 22px; font-weight: 800; color: #0f766e; }
+  .logo .mark { width: 38px; height: 38px; border-radius: 12px; background: linear-gradient(135deg, #0d9488, #0b3b4d); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 22px; }
+  .nav-links { display: flex; gap: 24px; font-size: 15px; }
+  .nav-links a { color: #334155; font-weight: 600; }
+  .nav-links a:hover { color: #0f766e; }
+  .btn { display: inline-block; background: #0d9488; color: #fff; font-weight: 700; padding: 12px 26px; border-radius: 999px; border: none; cursor: pointer; font-size: 16px; }
+  .btn:hover { background: #0f766e; }
+  .btn-light { background: #fff; color: #0f766e; border: 2px solid #0f766e; }
+  .btn-light:hover { background: #f0fdfa; }
+  .call-btn { font-weight: 700; color: #0f766e; font-size: 16px; white-space: nowrap; }
+  .hero { background: linear-gradient(135deg, #0b3b4d 0%, #0f766e 55%, #14b8a6 100%); color: #fff; }
+  .hero-inner { max-width: 1100px; margin: 0 auto; padding: 64px 20px 84px; display: grid; grid-template-columns: 1fr 1fr; gap: 44px; align-items: center; }
+  .hero h1 { font-size: 46px; line-height: 1.12; font-weight: 800; margin-bottom: 16px; }
+  .hero p { font-size: 18px; opacity: .95; margin-bottom: 26px; }
+  .hero-cta { display: flex; gap: 12px; flex-wrap: wrap; }
+  .hero-img { border-radius: 20px; box-shadow: 0 16px 40px rgba(0,0,0,.28); width: 100%; height: 340px; object-fit: cover; }
+  .stats { max-width: 1100px; margin: -34px auto 0; padding: 0 20px; position: relative; z-index: 2; }
+  .stats-grid { background: #fff; border-radius: 16px; box-shadow: 0 8px 28px rgba(0,0,0,.10); display: grid; grid-template-columns: repeat(4, 1fr); text-align: center; padding: 22px 10px; }
+  .stat b { display: block; font-size: 28px; color: #0f766e; }
+  .stat span { font-size: 14px; color: #64748b; }
+  section { max-width: 1100px; margin: 0 auto; padding: 70px 20px; }
+  .section-head { text-align: center; max-width: 640px; margin: 0 auto 44px; }
+  .section-head h2 { font-size: 32px; font-weight: 800; margin-bottom: 10px; color: #0b3b4d; }
+  .section-head p { color: #64748b; font-size: 17px; }
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+  .card { border: 1px solid #e2e8f0; border-radius: 16px; overflow: hidden; background: #fff; }
+  .card:hover { border-color: #14b8a6; box-shadow: 0 8px 24px rgba(15,118,110,.12); }
+  .card img { width: 100%; height: 210px; object-fit: cover; }
+  .card-body { padding: 22px; }
+  .card .icon { width: 52px; height: 52px; border-radius: 14px; background: #ccfbf1; display: flex; align-items: center; justify-content: center; font-size: 26px; margin-bottom: 16px; }
+  .card h3 { font-size: 19px; margin-bottom: 6px; color: #0b3b4d; }
+  .card p { font-size: 15px; color: #64748b; margin-bottom: 12px; }
+  .card ul { list-style: none; font-size: 14px; color: #475569; }
+  .card ul li { padding: 3px 0; }
+  .card ul li::before { content: "✓ "; color: #0f766e; font-weight: 700; }
+  .doctors { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
+  .doctor { border: 1px solid #e2e8f0; border-radius: 16px; overflow: hidden; background: #fff; text-align: center; }
+  .doctor:hover { border-color: #14b8a6; box-shadow: 0 8px 24px rgba(15,118,110,.12); }
+  .doctor img { width: 100%; height: 280px; object-fit: cover; object-position: top; }
+  .doctor-body { padding: 20px 16px 24px; }
+  .doctor h3 { font-size: 18px; color: #0b3b4d; margin-bottom: 2px; }
+  .doctor .role { color: #0f766e; font-weight: 700; font-size: 14px; margin-bottom: 4px; }
+  .doctor .exp { font-size: 13px; color: #64748b; margin-bottom: 8px; }
+  .doctor p { font-size: 14px; color: #475569; }
+  .gallery { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .gallery figure { border-radius: 16px; overflow: hidden; position: relative; }
+  .gallery img { width: 100%; height: 240px; object-fit: cover; }
+  .gallery figcaption { position: absolute; left: 0; right: 0; bottom: 0; background: linear-gradient(transparent, rgba(11,59,77,.85)); color: #fff; font-weight: 600; font-size: 14px; padding: 34px 14px 12px; }
+  .why { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; text-align: center; }
+  .why .item .icon { width: 60px; height: 60px; border-radius: 50%; background: #f0fdfa; border: 2px solid #99f6e4; display: flex; align-items: center; justify-content: center; font-size: 28px; margin: 0 auto 12px; }
+  .why h3 { font-size: 17px; color: #0b3b4d; margin-bottom: 4px; }
+  .why p { color: #64748b; font-size: 14px; }
+  .booking { background: #f0fdfa; border-radius: 20px; padding: 44px 34px; display: grid; grid-template-columns: 1fr 1fr; gap: 36px; align-items: center; }
+  .booking h2 { font-size: 30px; font-weight: 800; margin-bottom: 10px; color: #0b3b4d; }
+  .booking p { color: #475569; margin-bottom: 14px; }
+  .booking ul { list-style: none; color: #334155; font-size: 15px; }
+  .booking ul li { padding: 4px 0; }
+  .booking ul li::before { content: "✓ "; color: #0f766e; font-weight: 700; }
+  form label { display: block; font-size: 14px; font-weight: 600; margin: 10px 0 4px; }
+  form input, form select, form textarea { width: 100%; padding: 11px 12px; border: 1px solid #cbd5e1; border-radius: 10px; font-size: 15px; font-family: inherit; background: #fff; }
+  form button { width: 100%; margin-top: 16px; }
+  .form-note { font-size: 13px; color: #94a3b8; margin-top: 10px; text-align: center; }
+  .form-ok { display: none; background: #dcfce7; border: 1px solid #86efac; color: #166534; border-radius: 12px; padding: 16px; margin-top: 14px; font-weight: 600; }
+  .reviews { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .review { background: #f8fafc; border-radius: 16px; padding: 26px; }
+  .review .stars { color: #f59e0b; letter-spacing: 2px; margin-bottom: 10px; }
+  .review p { font-size: 15px; color: #334155; font-style: italic; }
+  .review .who { margin-top: 14px; font-weight: 700; font-size: 14px; display: flex; align-items: center; gap: 10px; }
+  .review .who img { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; }
+  .review .who span { display: block; font-weight: 400; color: #64748b; }
+  .avatar { width: 44px; height: 44px; border-radius: 50%; background: #0d9488; color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 800; flex: none; }
+  .faq-item { border-bottom: 1px solid #e2e8f0; padding: 18px 0; }
+  .faq-item h3 { font-size: 18px; margin-bottom: 6px; color: #0b3b4d; }
+  .faq-item p { color: #64748b; font-size: 15px; }
+  .cta-band { background: linear-gradient(135deg, #0b3b4d, #0f766e); border-radius: 20px; color: #fff; text-align: center; padding: 54px 30px; }
+  .cta-band h2 { font-size: 30px; font-weight: 800; margin-bottom: 10px; }
+  .cta-band p { opacity: .92; margin-bottom: 24px; }
+  footer { background: #0b3b4d; color: #cbd5e1; }
+  footer .foot-inner { max-width: 1100px; margin: 0 auto; padding: 44px 20px; display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 30px; }
+  footer h4 { color: #fff; margin-bottom: 10px; }
+  footer p, footer li { font-size: 14px; }
+  footer ul { list-style: none; }
+  footer a { color: #5eead4; }
+  .foot-note { border-top: 1px solid #155e75; text-align: center; padding: 16px; font-size: 13px; color: #94a3b8; }
+  @media (max-width: 860px) {
+    .hero-inner { grid-template-columns: 1fr; padding: 48px 20px 60px; }
+    .hero h1 { font-size: 34px; }
+    .hero-img { height: 260px; }
+    .nav-links { display: none; }
+    .cards, .reviews { grid-template-columns: 1fr; }
+    .doctors, .gallery, .why { grid-template-columns: repeat(2, 1fr); }
+    .booking { grid-template-columns: 1fr; padding: 30px 22px; }
+    .stats-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    footer .foot-inner { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<div class="sample-bar">✦ <b>Sample demo website</b> — built to show what your dental clinic website could look like. Your logo, theme and colors can replace these. ✦</div>
+
+<header>
+  <div class="nav">
+    <div class="logo"><span class="mark">🦷</span> Pearl Dental Care</div>
+    <nav class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#doctors">Doctors</a>
+      <a href="#gallery">Clinic</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#faq">FAQs</a>
+    </nav>
+    <div>
+      <a class="call-btn" href="tel:+923210000000">0321-0000000</a>&nbsp;&nbsp;
+      <a class="btn" href="#book">Book Appointment</a>
+    </div>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="hero-inner">
+    <div>
+      <h1>A healthy smile starts here.</h1>
+      <p>Gentle, modern dental care in Johar Town, Lahore — from checkups and cleaning to braces, implants and kids dentistry. Book online in 60 seconds.</p>
+      <div class="hero-cta">
+        <a class="btn btn-light" href="#book">Book an Appointment</a>
+        <a class="btn" style="background:#fff;color:#0f766e" href="#services">See Services</a>
+      </div>
+    </div>
+    <img class="hero-img" src="images/hero.jpg" alt="Dentist talking with a smiling patient in a bright modern dental clinic">
+  </div>
+</div>
+
+<div class="stats">
+  <div class="stats-grid">
+    <div class="stat"><b>12+</b><span>Years of experience</span></div>
+    <div class="stat"><b>10,000+</b><span>Happy patients</span></div>
+    <div class="stat"><b>4.9★</b><span>Google rating</span></div>
+    <div class="stat"><b>6 days</b><span>Open every week</span></div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="section-head">
+    <h2>Dental services for the whole family</h2>
+    <p>Modern equipment, sterilized instruments and honest advice — no unnecessary treatment.</p>
+  </div>
+  <div class="cards">
+    <div class="card">
+      <img src="images/service-cleaning.jpg" alt="Dental cleaning and polishing treatment">
+      <div class="card-body">
+        <h3>Cleaning &amp; Polishing</h3>
+        <p>Removes plaque, tartar and stains for a fresh, healthy smile. Recommended every 6 months.</p>
+        <ul><li>Ultrasonic scaling</li><li>Polishing &amp; stain removal</li><li>Gum health check</li></ul>
+      </div>
+    </div>
+    <div class="card">
+      <img src="images/service-braces.jpg" alt="Smiling patient with clear braces">
+      <div class="card-body">
+        <h3>Braces &amp; Clear Aligners</h3>
+        <p>Straighten your teeth with metal braces or nearly invisible clear aligners — for teens and adults.</p>
+        <ul><li>Free smile assessment</li><li>Clear aligners available</li><li>Retainers included</li></ul>
+      </div>
+    </div>
+    <div class="card">
+      <img src="images/service-implants.jpg" alt="Dental implant treatment">
+      <div class="card-body">
+        <h3>Dental Implants</h3>
+        <p>Permanent, natural-looking replacement for missing teeth — eat, speak and smile with confidence.</p>
+        <ul><li>Titanium implants</li><li>Single &amp; full-mouth</li><li>Natural look &amp; feel</li></ul>
+      </div>
+    </div>
+    <div class="card">
+      <img src="images/service-whitening.jpg" alt="Professional teeth whitening treatment">
+      <div class="card-body">
+        <h3>Teeth Whitening</h3>
+        <p>Safe, professional whitening for a visibly brighter smile — usually in a single visit.</p>
+        <ul><li>One-visit treatment</li><li>Enamel-safe</li><li>Long-lasting results</li></ul>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-body">
+        <div class="icon">🦷</div>
+        <h3>Root Canal Treatment</h3>
+        <p>Painless single-visit root canal to save your natural tooth and stop the pain for good.</p>
+        <ul><li>Single-visit RCT</li><li>Digital X-ray</li><li>Painless anaesthesia</li></ul>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-body">
+        <div class="icon">🧒</div>
+        <h3>Kids Dentistry</h3>
+        <p>Friendly, gentle dental care that makes children love visiting the dentist.</p>
+        <ul><li>Checkups &amp; fluoride</li><li>Fissure sealants</li><li>Habit counselling</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="doctors" style="padding-top:0">
+  <div class="section-head">
+    <h2>Meet our doctors</h2>
+    <p>Experienced, friendly dentists who explain everything before they begin.</p>
+  </div>
+  <div class="doctors">
+    <div class="doctor">
+      <img src="images/doctor-1.jpg" alt="Dr. Ahmed Raza, Chief Dental Surgeon">
+      <div class="doctor-body">
+        <h3>Dr. Ahmed Raza</h3>
+        <div class="role">Chief Dental Surgeon</div>
+        <div class="exp">12 years experience · BDS, FCPS</div>
+        <p>General &amp; cosmetic dentistry, smile designing.</p>
+      </div>
+    </div>
+    <div class="doctor">
+      <img src="images/doctor-2.jpg" alt="Dr. Ayesha Khan, Orthodontist">
+      <div class="doctor-body">
+        <h3>Dr. Ayesha Khan</h3>
+        <div class="role">Orthodontist</div>
+        <div class="exp">8 years experience · BDS, MDS</div>
+        <p>Braces &amp; clear aligners for teens and adults.</p>
+      </div>
+    </div>
+    <div class="doctor">
+      <img src="images/doctor-3.jpg" alt="Dr. Bilal Hussain, Implantologist">
+      <div class="doctor-body">
+        <h3>Dr. Bilal Hussain</h3>
+        <div class="role">Implantologist</div>
+        <div class="exp">10 years experience · BDS, MSc</div>
+        <p>Dental implants &amp; smile restoration.</p>
+      </div>
+    </div>
+    <div class="doctor">
+      <img src="images/doctor-4.jpg" alt="Dr. Sana Malik, Pediatric Dentist">
+      <div class="doctor-body">
+        <h3>Dr. Sana Malik</h3>
+        <div class="role">Pediatric Dentist</div>
+        <div class="exp">7 years experience · BDS, MDS</div>
+        <p>Gentle dental care for kids of all ages.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="gallery" style="padding-top:0">
+  <div class="section-head">
+    <h2>Inside the clinic</h2>
+    <p>Clean, calm and comfortable — designed so you can relax.</p>
+  </div>
+  <div class="gallery">
+    <figure><img src="images/clinic-reception.jpg" alt="Clinic reception area"><figcaption>Reception</figcaption></figure>
+    <figure><img src="images/clinic-room.jpg" alt="Modern dental treatment room"><figcaption>Treatment Room</figcaption></figure>
+    <figure><img src="images/clinic-patient.jpg" alt="Happy patient smiling after treatment"><figcaption>Happy Patients</figcaption></figure>
+    <figure><img src="images/clinic-lounge.jpg" alt="Bright waiting lounge"><figcaption>Waiting Lounge</figcaption></figure>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="section-head">
+    <h2>Why patients choose us</h2>
+  </div>
+  <div class="why">
+    <div class="item"><div class="icon">🛡️</div><h3>100% Sterilized</h3><p>Autoclave-sterilized instruments for every patient.</p></div>
+    <div class="item"><div class="icon">💬</div><h3>Honest Advice</h3><p>We explain the options and never push extra treatment.</p></div>
+    <div class="item"><div class="icon">⏰</div><h3>On-Time Appointments</h3><p>Your time matters — minimal waiting, always.</p></div>
+    <div class="item"><div class="icon">📍</div><h3>Easy to Reach</h3><p>Main road location with parking, in Johar Town.</p></div>
+  </div>
+</section>
+
+<section id="book" style="padding-top:0">
+  <div class="booking">
+    <div>
+      <h2>Book your appointment in 60 seconds</h2>
+      <p>Tell us what you need and we will confirm your slot by call or WhatsApp within one business hour.</p>
+      <ul>
+        <li>Same-day appointments available</li>
+        <li>Female doctor available for ladies &amp; kids</li>
+        <li>Digital X-ray in clinic</li>
+        <li>Easy parking on main road</li>
+      </ul>
+    </div>
+    <form id="bookForm">
+      <label for="name">Your name</label>
+      <input id="name" type="text" placeholder="Ali Raza" required>
+      <label for="phone">Phone / WhatsApp</label>
+      <input id="phone" type="tel" placeholder="03xx-xxxxxxx" required>
+      <label for="service">Service</label>
+      <select id="service">
+        <option>General Checkup</option>
+        <option>Cleaning &amp; Polishing</option>
+        <option>Braces &amp; Clear Aligners</option>
+        <option>Dental Implants</option>
+        <option>Teeth Whitening</option>
+        <option>Root Canal Treatment</option>
+        <option>Kids Dentistry</option>
+      </select>
+      <label for="date">Preferred date</label>
+      <input id="date" type="date">
+      <label for="notes">Anything we should know?</label>
+      <textarea id="notes" rows="2" placeholder="Tooth pain, sensitivity, braces consultation…"></textarea>
+      <button class="btn" type="submit">Request My Appointment →</button>
+      <div class="form-ok" id="formOk">✓ Thanks! Your request is in — we will call you shortly to confirm your slot. (Demo form: nothing was sent.)</div>
+      <p class="form-note">Demo form for illustration — it does not send data anywhere.</p>
+    </form>
+  </div>
+</section>
+
+<section id="reviews" style="padding-top:0">
+  <div class="section-head">
+    <h2>What patients say</h2>
+    <p>Real reviews from Google — 4.9★ average.</p>
+  </div>
+  <div class="reviews">
+    <div class="review"><div class="stars">★★★★★</div><p>"I was scared of dentists for years. Dr. Ahmed explained everything first and the cleaning was completely painless. Best clinic in Johar Town."</p><div class="who"><img src="images/clinic-patient.jpg" alt="Patient photo"><div>Fatima S.<span>Cleaning &amp; Polishing</span></div></div></div>
+    <div class="review"><div class="stars">★★★★★</div><p>"My daughter got her braces here. Dr. Ayesha is so patient with kids — my daughter actually looks forward to her visits now."</p><div class="who"><div class="avatar">AK</div><div>Ahmed K.<span>Braces · Father of patient</span></div></div></div>
+    <div class="review"><div class="stars">★★★★★</div><p>"Got two implants done. The whole process was explained clearly, no hidden charges, and I can eat everything again. Highly recommended."</p><div class="who"><div class="avatar">MB</div><div>Malik B.<span>Dental Implants</span></div></div></div>
+  </div>
+</section>
+
+<section id="faq" style="padding-top:0">
+  <div class="section-head" style="text-align:left;max-width:800px;margin:0 auto 20px">
+    <h2>Frequently asked questions</h2>
+  </div>
+  <div style="max-width:800px;margin:0 auto">
+    <div class="faq-item"><h3>Do I need an appointment, or can I walk in?</h3><p>Walk-ins are welcome, but appointments get priority and almost no waiting time. Book online or call us.</p></div>
+    <div class="faq-item"><h3>Is dental treatment painful?</h3><p>We use modern anaesthesia and gentle techniques — most patients are surprised how comfortable it is.</p></div>
+    <div class="faq-item"><h3>Do you treat children?</h3><p>Yes — Dr. Sana Malik specializes in kids dentistry, and we keep the visit fun and fear-free.</p></div>
+    <div class="faq-item"><h3>How often should I visit the dentist?</h3><p>Every 6 months for a checkup and cleaning — even if nothing hurts. Early problems are cheaper to fix.</p></div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="cta-band">
+    <h2>Ready to smile with confidence?</h2>
+    <p>Book your appointment today — your first checkup includes a free consultation.</p>
+    <a class="btn" style="background:#fff;color:#0f766e" href="#book">Book an Appointment →</a>
+  </div>
+</section>
+
+<footer>
+  <div class="foot-inner">
+    <div>
+      <h4>Pearl Dental Care</h4>
+      <p>Modern dental care in Johar Town, Lahore. Sterilized instruments, honest advice and gentle treatment for the whole family.</p>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li>📞 <a href="tel:+923210000000">0321-0000000</a></li>
+        <li>✉️ <a href="mailto:hello@pearldental.example">hello@pearldental.example</a></li>
+        <li>🕐 Mon–Sat, 11:00 AM – 8:00 PM</li>
+        <li>📍 Main Boulevard, Johar Town, Lahore</li>
+      </ul>
+    </div>
+    <div>
+      <h4>Services</h4>
+      <ul>
+        <li>Cleaning &amp; Polishing</li>
+        <li>Braces &amp; Clear Aligners</li>
+        <li>Dental Implants</li>
+        <li>Teeth Whitening</li>
+        <li>Root Canal Treatment</li>
+        <li>Kids Dentistry</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-note">© 2026 Pearl Dental Care (sample demo website) · Demo built by Zain Ul Abdeen — your logo, theme and colors can replace these.</div>
+</footer>
+
+<script>
+  document.getElementById('bookForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    document.getElementById('formOk').style.display = 'block';
+    this.querySelector('button[type="submit"]').textContent = 'Request Sent ✓';
+  });
+</script>
+
+</body>
+</html>
